@@ -5,7 +5,7 @@ import { DisplayHeading } from "./Typography";
 /**
  * White "paper" panel inset on the dark canvas, as in the reference design's
  * "Our Signature Services" and "What Our Clients Say" blocks: a centred
- * blackletter title, a dashed rule, then content.
+ * display-type title, a dashed rule, then content.
  */
 export function PaperPanel({
   title,
