@@ -42,7 +42,7 @@ export function SummaryCard({
           </button>
         ) : null}
       </div>
-      <p className="mt-4 font-blackletter text-[2rem] leading-tight">{service?.name ?? "Choose a service"}</p>
+      <p className="mt-4 font-heading text-[2rem] leading-tight">{service?.name ?? "Choose a service"}</p>
       <dl className="mt-4 divide-y divide-dashed divide-ink-line border-y border-dashed border-ink-line">
         <SummaryRow label="Duration" value={service ? formatDuration(service.durationMinutes) : null} />
         <SummaryRow label="Price" value={service ? formatServicePrice(service) : null} />
