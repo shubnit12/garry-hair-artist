@@ -1,20 +1,31 @@
 @import "tailwindcss";
 
 /*
- * Design tokens — monochrome editorial palette inspired by classic barbering:
- * near-black "ink" canvas, white "paper" panels, blackletter display type and
- * a monospaced body face.
+ * Design tokens — "Blush & Berry": a soft blush page, warm-white panels, deep
+ * berry type, Playfair Display headings and a monospaced body face.
+ *
+ * The same token names serve two contexts, each pairing a surface with the
+ * colour that sits on it:
+ * - Page (:root): `ink` is the blush page and `paper` is the berry on it
+ *   (text, the header "Book now" button, active marks). `ink-soft`/`ink-line`
+ *   are page surfaces and lines; `smoke` is muted text on the page.
+ * - Panels (`.theme-paper`, below): `paper` is the warm-white panel and `ink`
+ *   the berry on it (text, buttons). `paper-soft`/`paper-line` are panel
+ *   surfaces and dashed rules; `ash` is muted text on a panel.
+ * Components only ever pair a surface with its partner (bg-ink + text-paper,
+ * bg-paper + text-ink), so both contexts stay readable without per-component
+ * colours. Contrast: text 11.6:1, muted text 6.2:1 or better, in both.
  */
 @theme {
-  --color-ink: #111111;
-  --color-ink-soft: #1a1a1a;
-  --color-ink-line: #2f2f2f;
-  --color-paper: #ffffff;
-  --color-paper-soft: #f5f4f2;
-  --color-paper-line: #8c8c8c;
-  --color-smoke: #a3a3a3; /* muted text on ink (7.6:1) */
-  --color-ash: #595959; /* muted text on paper (7:1) */
-  --color-danger: #b42318;
+  --color-ink: #f7e9e6; /* blush page */
+  --color-ink-soft: #f1ddd9;
+  --color-ink-line: #dbbbb7;
+  --color-paper: #4a1e33; /* deep berry on the page (11.6:1) */
+  --color-paper-soft: #5e2c44;
+  --color-paper-line: #c4a0a9;
+  --color-smoke: #7a4659; /* muted text on the page (6.2:1) */
+  --color-ash: #7a4659;
+  --color-danger: #a3241b; /* on the page (6.3:1) */
   --color-danger-soft: #fda29b;
   --color-success: #067647;
   --color-success-soft: #75e0a7;
@@ -44,7 +55,7 @@
 }
 
 @theme inline {
-  --font-display: var(--font-blackletter), "Old English Text MT", serif;
+  --font-display: var(--font-playfair), Georgia, "Times New Roman", serif;
   --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo,
     monospace;
   --font-sans: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo,
@@ -62,7 +73,7 @@
 
   html {
     scroll-padding-top: calc(var(--header-height) + 1rem);
-    color-scheme: dark;
+    color-scheme: light;
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
     scroll-behavior: smooth;
@@ -96,8 +107,18 @@
     outline-offset: 3px;
   }
 
-  /* Paper panels flip the native control palette to light. */
+  /* Panels: warm-white surface with berry on it (see the token notes above). */
   .theme-paper {
+    --color-paper: #fffcfb;
+    --color-paper-soft: #fbf0ee;
+    --color-paper-line: #c6a1ab;
+    --color-ink: #5b2340; /* berry on the panel (11.7:1) */
+    --color-ink-soft: #6b2d4c;
+    --color-ink-line: #7a4060;
+    --color-ash: #76505e; /* muted text on the panel (6.7:1, 6.1:1 on paper-soft) */
+    --color-smoke: #76505e;
+    --color-danger: #b42318;
+
     color-scheme: light;
     background-color: var(--color-paper);
     color: var(--color-ink);
@@ -141,10 +162,10 @@
   }
 }
 
-@utility font-blackletter {
+@utility font-heading {
   font-family: var(--font-display);
-  font-weight: 400;
-  letter-spacing: 0;
+  font-weight: 500;
+  letter-spacing: -0.01em;
   font-feature-settings: normal;
 }
 
