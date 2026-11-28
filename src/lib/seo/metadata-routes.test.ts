@@ -104,13 +104,13 @@ describe("robots", () => {
 });
 
 describe("manifest", () => {
-  it("uses the brand name, ink colours and generated icons", async () => {
+  it("uses the brand name, blush page colour and generated icons", async () => {
     const result = await manifest();
     expect(result).toMatchObject({
       name: "Garry Hair Artist",
       short_name: "Garry",
-      background_color: "#111111",
-      theme_color: "#111111",
+      background_color: "#f7e9e6",
+      theme_color: "#f7e9e6",
       start_url: "/",
     });
     expect(result.icons?.map((icon) => icon.src)).toEqual(["/icon", "/apple-icon"]);
