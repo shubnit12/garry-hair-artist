@@ -29,7 +29,7 @@ export default function SiteError({ retry }: { error: unknown; retry: () => void
         id="error-title"
         ref={headingRef}
         tabIndex={-1}
-        className="mt-5 max-w-4xl font-blackletter text-[clamp(3rem,11vw,7.5rem)] leading-[0.95] text-balance outline-none"
+        className="mt-5 max-w-4xl font-heading text-[clamp(3rem,11vw,7.5rem)] leading-[0.95] text-balance outline-none"
       >
         A Small Snag
       </h1>
