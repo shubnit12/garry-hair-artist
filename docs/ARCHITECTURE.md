@@ -70,10 +70,11 @@ src/sanity/
 
 ## Design system
 
-Monochrome editorial look modelled on the client's reference ("Axiom Shear" barbershop template):
+Editorial layout modelled on the client's reference ("Axiom Shear" barbershop template), in the softer "Blush & Berry" palette chosen for Garry's mostly female clientele (2026-11):
 
-- Canvas `bg-ink` (#111) with `text-paper` (#fff). White "paper" panels (`theme-paper` class / `<PaperPanel>`) inset on the dark canvas for key sections, separated by **dashed** rules (`rule-dashed`).
-- Display type: blackletter **UnifrakturMaguntia** (`font-blackletter`, `<DisplayHeading>`). Body/UI: **Geist Mono** (default `font-mono`). Small labels are uppercase mono with wide tracking (`<Eyebrow>`, `<MonoTitle>`).
+- Page canvas `bg-ink` with `text-paper`. Warm-white "paper" panels (`theme-paper` class / `<PaperPanel>`) inset on the canvas for key sections, separated by **dashed** rules (`rule-dashed`).
+- The same token names mean different colours per context (see the notes in `globals.css`): on the page, `ink` is the blush canvas (#f7e9e6) and `paper` the deep berry on it (#4a1e33); inside `.theme-paper`, `paper` is the warm-white panel (#fffcfb) and `ink` the berry on it (#5b2340). Components only pair a surface with its partner (`bg-ink` + `text-paper`, `bg-paper` + `text-ink`), so both contexts stay readable. Generated assets (favicon, share card, manifest) use the matching `BRAND_*` constants in `src/lib/seo/constants.ts`.
+- Display type: **Playfair Display** (`font-heading`, `<DisplayHeading>`), also used for the "GH" logo and the large "Garry" wordmarks. Body/UI: **Geist Mono** (default `font-mono`). Small labels are uppercase mono with wide tracking (`<Eyebrow>`, `<MonoTitle>`).
 - Muted text: `text-smoke` on ink, `text-ash` on paper. Lines: `border-ink-line` on ink, `rule-dashed` / `border-paper-line` on paper.
 - Buttons: `<ButtonLink variant="ink">` on paper, `variant="paper"` on ink. `<ArrowLink>` = underlined link with chevron.
 - Layout width: `container-site` utility (max 1440px, 16px gutters mobile / 24px ≥640px).
