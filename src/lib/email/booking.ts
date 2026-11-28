@@ -3,7 +3,7 @@ import { formatLongDate, formatShortDate } from "@/lib/booking/time";
 import type { BookingStatus } from "@/lib/booking/types";
 import { formatDuration, formatTime24 } from "@/lib/format";
 
-import { button, detailsTable, emailLayout, escapeHtml, mutedParagraph, paragraph, type DetailRow } from "./layout";
+import { button, detailsTable, EMAIL_COLORS, emailLayout, escapeHtml, mutedParagraph, paragraph, type DetailRow } from "./layout";
 
 /**
  * Booking email templates (HTML + plain text). Pure functions: callers pass
@@ -102,7 +102,7 @@ function textFooter(ctx: BookingEmailContext): string {
 }
 
 function link(label: string, href: string): string {
-  return `<p style="margin:0 0 16px;font:13px/1.7 'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace;"><a href="${escapeHtml(href)}" style="color:#111111;text-decoration:underline;">${escapeHtml(label)}</a></p>`;
+  return `<p style="margin:0 0 16px;font:13px/1.7 'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace;"><a href="${escapeHtml(href)}" style="color:${EMAIL_COLORS.text};text-decoration:underline;">${escapeHtml(label)}</a></p>`;
 }
 
 /** Owner: a new booking (or booking request) came in from the website. */
