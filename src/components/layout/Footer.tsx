@@ -148,14 +148,16 @@ export function Footer({
       </div>
 
       {/*
-        Sized to the container's content box (the name is ~7.3em wide), so it
-        always fits and centres. Clipped sideways only, as a guard for a longer
-        name from the CMS; never vertically, which cut the descenders.
+        Sized to the container's content box (the name is ~7.4em wide in
+        Playfair Display), so it always fits and centres. Clipped sideways only,
+        as a guard for a longer name from the CMS; never vertically, which cut
+        the descenders. With leading-none the "y" tail reaches 0.1em below the
+        line box, so pb-[0.15em] keeps it clear of the divider underneath.
       */}
       <div className="container-site overflow-x-clip @container">
         <p
           aria-hidden="true"
-          className="select-none whitespace-nowrap text-center font-blackletter text-[min(13cqw,12rem)] leading-none text-paper"
+          className="select-none whitespace-nowrap pb-[0.15em] text-center font-heading text-[min(13cqw,12rem)] leading-none text-paper"
         >
           {settings.businessName}
         </p>
