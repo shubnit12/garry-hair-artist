@@ -130,10 +130,15 @@ export function GalleryCarousel({
                 fill
                 sizes="(min-width: 1440px) 552px, (min-width: 1024px) 38vw, (min-width: 640px) 44vw, 87vw"
               />
-              <figcaption className="absolute inset-x-0 bottom-0 bg-linear-to-t from-ink/90 via-ink/55 to-transparent px-4 pb-4 pt-20 sm:px-5 sm:pb-5">
+              {/*
+                A near-solid page-colour strip, not a fade: the caption keeps its
+                contrast over any photo (berry ≥ 8.7:1, muted ≥ 5:1 even over
+                black) without washing out the bottom of the picture.
+              */}
+              <figcaption className="absolute inset-x-0 bottom-0 bg-ink/95 px-4 py-3 sm:px-5 sm:py-3.5">
                 <p className="text-[12px] uppercase tracking-[0.16em] sm:text-[13px]">{item.title}</p>
                 {item.caption ? (
-                  <p className="mt-1 text-[12px] leading-snug text-paper/85">{item.caption}</p>
+                  <p className="mt-1 text-[12px] leading-snug text-smoke">{item.caption}</p>
                 ) : null}
               </figcaption>
             </figure>
