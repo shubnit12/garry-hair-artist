@@ -412,7 +412,7 @@ export function ContactForm({
 /** 16px text everywhere so iOS Safari never zooms into a focused field. */
 const fieldBase =
   "block w-full rounded-none border border-paper-line bg-paper px-4 py-3 text-base text-ink " +
-  "placeholder:text-[#737373] transition-colors hover:border-ink focus:border-ink " +
+  "placeholder:text-[#876370] transition-colors hover:border-ink focus:border-ink " +
   "aria-[invalid=true]:border-danger";
 const inputClasses = `${fieldBase} min-h-12`;
 
