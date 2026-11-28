@@ -5,17 +5,17 @@ import { ImageResponse } from "next/og";
 
 import { fallbackSiteSettings, localImages } from "@/lib/content/fallback";
 import {
-  BRAND_INK,
-  BRAND_PAPER,
-  BRAND_SMOKE,
+  BRAND_BERRY,
+  BRAND_CANVAS,
+  BRAND_MUTED,
   OG_IMAGE_ALT,
   OG_IMAGE_SIZE,
 } from "@/lib/seo/constants";
-import { BLACKLETTER, LABEL, blackletterFontOption, labelFontOption } from "@/lib/seo/og-fonts";
+import { DISPLAY, LABEL, displayFontOption, labelFontOption } from "@/lib/seo/og-fonts";
 
 /**
  * Default social share card (1200×630) for every page: brand name in
- * blackletter beside one of Garry's photos. Static — generated once at build
+ * Playfair Display on the blush page colour, beside one of Garry's photos. Static — generated once at build
  * time from local files, so it never depends on the CMS being reachable.
  */
 
@@ -51,8 +51,8 @@ export default function OpengraphImage() {
           width: "100%",
           height: "100%",
           display: "flex",
-          background: BRAND_INK,
-          color: BRAND_PAPER,
+          background: BRAND_CANVAS,
+          color: BRAND_BERRY,
         }}
       >
         <div
@@ -65,23 +65,23 @@ export default function OpengraphImage() {
           }}
         >
           <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-            <div style={{ display: "flex", fontFamily: BLACKLETTER, fontSize: 52, lineHeight: 1 }}>
+            <div style={{ display: "flex", fontFamily: DISPLAY, fontSize: 50, lineHeight: 1, letterSpacing: -1 }}>
               <span>G</span>
-              <span style={{ marginLeft: -2 }}>H</span>
+              <span>H</span>
             </div>
-            <span style={{ ...label, fontSize: 16, color: BRAND_SMOKE }}>By appointment</span>
+            <span style={{ ...label, fontSize: 16, color: BRAND_MUTED }}>By appointment</span>
           </div>
 
           <div style={{ display: "flex", flexDirection: "column" }}>
             {titleLines.map((line) => (
               <div
                 key={line}
-                style={{ display: "flex", fontFamily: BLACKLETTER, fontSize: 112, lineHeight: 1.02 }}
+                style={{ display: "flex", fontFamily: DISPLAY, fontSize: 104, lineHeight: 1.05, letterSpacing: -1 }}
               >
                 {line}
               </div>
             ))}
-            <div style={{ ...label, display: "flex", marginTop: 30, color: BRAND_SMOKE }}>
+            <div style={{ ...label, display: "flex", marginTop: 30, color: BRAND_MUTED }}>
               {`Hair Artist · ${location}`}
             </div>
           </div>
@@ -91,12 +91,12 @@ export default function OpengraphImage() {
               display: "flex",
               alignItems: "center",
               justifyContent: "space-between",
-              borderTop: `1px dashed ${BRAND_SMOKE}`,
+              borderTop: `1px dashed ${BRAND_MUTED}`,
               paddingTop: 26,
             }}
           >
             <span style={{ ...label, textDecoration: "underline" }}>Book online  ›</span>
-            <span style={{ ...label, fontSize: 16, color: BRAND_SMOKE }}>Cut · Colour · Care</span>
+            <span style={{ ...label, fontSize: 16, color: BRAND_MUTED }}>Cut · Colour · Care</span>
           </div>
         </div>
 
@@ -111,6 +111,6 @@ export default function OpengraphImage() {
         </div>
       </div>
     ),
-    { ...OG_IMAGE_SIZE, fonts: [blackletterFontOption, labelFontOption] },
+    { ...OG_IMAGE_SIZE, fonts: [displayFontOption, labelFontOption] },
   );
 }
