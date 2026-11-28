@@ -42,7 +42,7 @@ function ProblemCard({
 }) {
   return (
     <div role="alert" className="theme-paper max-w-3xl px-4 py-8 sm:px-8 sm:py-10 lg:px-10">
-      <h2 className="font-blackletter text-[clamp(2rem,6vw,2.75rem)] leading-tight">{title}</h2>
+      <h2 className="font-heading text-[clamp(2rem,6vw,2.75rem)] leading-tight">{title}</h2>
       <div className="mt-4 max-w-xl space-y-3 text-sm leading-relaxed text-ash">{children}</div>
       {action ? <div className="mt-6">{action}</div> : null}
       <div className="rule-dashed mt-8 border-t pt-6">
@@ -218,7 +218,7 @@ export function ManageBooking({
       <hr className="rule-dashed border-t" />
 
       <div className="px-4 py-7 sm:px-8 sm:py-8 lg:px-10">
-        <h2 id={headingId} className="font-blackletter text-[clamp(2rem,6vw,2.75rem)] leading-tight">
+        <h2 id={headingId} className="font-heading text-[clamp(2rem,6vw,2.75rem)] leading-tight">
           {booking.serviceName}
         </h2>
         <dl className="mt-6 grid gap-x-8 gap-y-5 sm:grid-cols-2">
