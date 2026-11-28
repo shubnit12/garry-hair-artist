@@ -11,7 +11,7 @@ export function StudioLoading({ backdrop = false }: { backdrop?: boolean }) {
       aria-hidden={backdrop || undefined}
       className="fixed inset-0 -z-10 flex flex-col items-center justify-center gap-4 bg-paper px-4 text-center text-ink dark:bg-[#101112] dark:text-paper"
     >
-      <span className="font-blackletter text-5xl leading-none" aria-hidden="true">
+      <span className="font-heading text-5xl leading-none" aria-hidden="true">
         Garry
       </span>
       <p className="animate-pulse font-mono text-[11px] uppercase tracking-[0.2em]">Loading studio…</p>

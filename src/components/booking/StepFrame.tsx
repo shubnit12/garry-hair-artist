@@ -4,9 +4,9 @@ import { useId, type ReactNode, type Ref } from "react";
 
 import { Eyebrow } from "@/components/ui/Typography";
 
-/** Blackletter step title; focusable so the wizard can move focus to it. */
+/** Display-type step title; focusable so the wizard can move focus to it. */
 export const stepHeadingClass =
-  "font-blackletter text-balance text-[clamp(2.25rem,7vw,3.25rem)] leading-[1.05] outline-none";
+  "font-heading text-balance text-[clamp(2.25rem,7vw,3.25rem)] leading-[1.05] outline-none";
 
 /**
  * White "paper" card for one wizard step: eyebrow, focusable heading, dashed

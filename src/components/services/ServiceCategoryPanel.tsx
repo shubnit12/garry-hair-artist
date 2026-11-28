@@ -7,7 +7,7 @@ import { BOOK_HREF } from "@/lib/site";
 
 import type { ServiceGroup } from "./categories";
 
-/** One white menu panel per category: blackletter title, then dashed-rule rows. */
+/** One white menu panel per category: display-type title, then dashed-rule rows. */
 export function ServiceCategoryPanel({ group }: { group: ServiceGroup }) {
   const titleId = `${group.anchor}-title`;
   const count = group.services.length;

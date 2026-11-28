@@ -3,7 +3,7 @@ import type { GalleryItem } from "@/lib/content/types";
 
 import { GalleryCarousel } from "./GalleryCarousel";
 
-/** "The Art of the Craft": centred blackletter title, short intro, portfolio carousel. */
+/** "The Art of the Craft": centred display-type title, short intro, portfolio carousel. */
 export function CraftGallery({
   heading,
   intro,

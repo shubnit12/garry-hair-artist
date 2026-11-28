@@ -2,7 +2,7 @@ import type { ValidContactMessage } from "@/lib/booking/schema";
 import { siteUrl } from "@/lib/env";
 import { BUSINESS_LOCALE, BUSINESS_TIMEZONE } from "@/lib/site";
 
-import { button, detailsTable, emailLayout, escapeHtml, mutedParagraph, paragraph, type DetailRow } from "./layout";
+import { button, detailsTable, EMAIL_COLORS, emailLayout, escapeHtml, mutedParagraph, paragraph, type DetailRow } from "./layout";
 
 /**
  * Owner notification for a website contact-form message.
@@ -64,7 +64,7 @@ export function buildContactOwnerEmail(input: ContactEmailInput): BuiltEmail {
   const mailto = `mailto:${input.email}?subject=${encodeURIComponent(replySubject)}`;
 
   const messageBlock = `
-  <div style="margin:0 0 24px;padding:16px 18px;border-left:3px solid #111111;background:#f5f4f2;font:14px/1.7 ${MONO};color:#111111;white-space:pre-wrap;word-break:break-word;">${escapeHtml(message).replaceAll("\n", "<br>")}</div>`;
+  <div style="margin:0 0 24px;padding:16px 18px;border-left:3px solid ${EMAIL_COLORS.text};background:${EMAIL_COLORS.soft};font:14px/1.7 ${MONO};color:${EMAIL_COLORS.text};white-space:pre-wrap;word-break:break-word;">${escapeHtml(message).replaceAll("\n", "<br>")}</div>`;
 
   const html = emailLayout({
     preheader: `${name}: ${singleLine(message).slice(0, 110)}`,

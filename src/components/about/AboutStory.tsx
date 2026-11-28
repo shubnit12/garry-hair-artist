@@ -13,7 +13,7 @@ export function AboutStory({
 }: {
   portrait: SiteImageData;
   story: string;
-  /** Short name shown as a blackletter sign-off, e.g. "Garry". */
+  /** Short name shown as a display-type sign-off, e.g. "Garry". */
   signature: string;
   /** Small caption under the portrait, e.g. "Hair artist · Surrey, BC". */
   caption: string;
@@ -45,7 +45,7 @@ export function AboutStory({
           </h2>
           <hr className="my-6 w-16 border-t border-paper/40" />
           {paragraphs.length ? <Prose paragraphs={paragraphs} className="max-w-xl text-paper/85" /> : null}
-          <p aria-hidden="true" className="mt-10 font-blackletter text-5xl leading-none sm:text-6xl">
+          <p aria-hidden="true" className="mt-10 font-heading text-5xl leading-none sm:text-6xl">
             {signature}
           </p>
           <ArrowLink href="/services" className="mt-10">

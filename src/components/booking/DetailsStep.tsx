@@ -40,7 +40,7 @@ function validate(selection: { serviceSlug: string; date: string; time: string }
 }
 
 const inputClass =
-  "block min-h-12 w-full scroll-mt-32 border border-ink/60 bg-paper px-3.5 py-3 text-base text-ink transition-colors placeholder:text-[#737373] hover:border-ink focus:border-ink focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-ink aria-invalid:border-danger aria-invalid:focus-visible:outline-danger";
+  "block min-h-12 w-full scroll-mt-32 border border-ink/60 bg-paper px-3.5 py-3 text-base text-ink transition-colors placeholder:text-[#876370] hover:border-ink focus:border-ink focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-ink aria-invalid:border-danger aria-invalid:focus-visible:outline-danger";
 
 function FieldShell({
   id,

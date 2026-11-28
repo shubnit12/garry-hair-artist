@@ -129,7 +129,7 @@ export type HomePage = {
   heroCtaLabel: string;
   /** Exactly two images render in the hero (narrow left, wide right). */
   heroImages: SiteImage[];
-  /** Large vertical blackletter word in the hero sidebar. */
+  /** Large vertical display-type word in the hero sidebar. */
   heroScript: string;
   servicesHeading: string;
   servicesIntro: string;

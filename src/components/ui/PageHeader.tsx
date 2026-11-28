@@ -4,7 +4,7 @@ import { DisplayHeading, Eyebrow } from "./Typography";
 
 /**
  * Standard top-of-page header for inner pages: small eyebrow, large
- * blackletter title and an optional intro, followed by a hairline rule.
+ * display-type title and an optional intro, followed by a hairline rule.
  */
 export function PageHeader({
   eyebrow,

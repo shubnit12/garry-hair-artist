@@ -1,8 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { Geist_Mono, UnifrakturMaguntia } from "next/font/google";
+import { Geist_Mono, Playfair_Display } from "next/font/google";
 
 import { getSiteSettings } from "@/lib/content/get";
 import { siteUrl } from "@/lib/env";
+import { BRAND_CANVAS } from "@/lib/seo/constants";
 
 import "./globals.css";
 
@@ -12,9 +13,9 @@ const mono = Geist_Mono({
   display: "swap",
 });
 
-const blackletter = UnifrakturMaguntia({
-  variable: "--font-blackletter",
-  weight: "400",
+/** Headings, the "GH" logo and the large "Garry" wordmarks (`font-heading`). */
+const display = Playfair_Display({
+  variable: "--font-playfair",
   subsets: ["latin"],
   display: "swap",
 });
@@ -43,13 +44,13 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export const viewport: Viewport = {
-  themeColor: "#111111",
-  colorScheme: "dark",
+  themeColor: BRAND_CANVAS,
+  colorScheme: "light",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-CA" className={`${mono.variable} ${blackletter.variable} h-full antialiased`}>
+    <html lang="en-CA" className={`${mono.variable} ${display.variable} h-full antialiased`}>
       <body className="min-h-full">{children}</body>
     </html>
   );

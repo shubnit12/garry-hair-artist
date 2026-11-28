@@ -6,7 +6,7 @@ Website and online booking for **Garry**, an independent hair artist in **Surrey
 - **Online booking:** clients pick a service, date and time; taken times show as **booked**; both Garry and the client get an email (with a calendar invite); clients can cancel through a private link.
 - **Studio (`/studio`):** Garry manages bookings (Today / Upcoming / Pending lists and a week Calendar), time off, opening hours, services and prices, portfolio photos, testimonials and every page's text.
 
-Design: a monochrome editorial look — near-black canvas, white "paper" panels, blackletter display type and a monospace body face — responsive from 320px phones to 2560px screens and built to WCAG 2.2 AA.
+Design: "Blush & Berry" — a soft blush page, warm-white panels, deep berry type, Playfair Display headings and a monospace body face — responsive from 320px phones to 2560px screens and built to WCAG 2.2 AA.
 
 ## Features
 
@@ -22,7 +22,7 @@ Design: a monochrome editorial look — near-black canvas, white "paper" panels,
 | Area | Tools |
 |---|---|
 | Framework | [Next.js 16](https://nextjs.org) (App Router, Turbopack, Cache Components, Partial Prefetching), React 19, TypeScript (strict) |
-| Styling | Tailwind CSS v4, `next/font` (Geist Mono + UnifrakturMaguntia) |
+| Styling | Tailwind CSS v4, `next/font` (Geist Mono + Playfair Display) |
 | CMS & database | [Sanity](https://www.sanity.io) v6 (Studio embedded at `/studio`), `next-sanity` (with its bundled `@sanity/client`) |
 | Email | [Resend](https://resend.com) |
 | Validation & dates | zod v4, date-fns v4 + `@date-fns/tz` |
