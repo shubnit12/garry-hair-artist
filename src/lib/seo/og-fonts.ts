@@ -13,9 +13,9 @@ import { join } from "node:path";
 
 const root = process.cwd();
 
-/** Blackletter display face used for the "GH" monogram and headings. */
-export const blackletterFont = await readFile(
-  join(root, "node_modules/@fontsource/unifrakturmaguntia/files/unifrakturmaguntia-latin-400-normal.woff"),
+/** Playfair Display (500), the site's heading face, for the "GH" monogram and titles. */
+export const displayFont = await readFile(
+  join(root, "node_modules/@fontsource/playfair-display/files/playfair-display-latin-500-normal.woff"),
 );
 
 /** Geist Regular — the default face bundled with next/og, for small labels. */
@@ -23,13 +23,13 @@ export const labelFont = await readFile(
   join(root, "node_modules/next/dist/compiled/@vercel/og/Geist-Regular.ttf"),
 );
 
-export const BLACKLETTER = "UnifrakturMaguntia";
+export const DISPLAY = "Playfair Display";
 export const LABEL = "Geist";
 
-export const blackletterFontOption = {
-  name: BLACKLETTER,
-  data: blackletterFont,
-  weight: 400,
+export const displayFontOption = {
+  name: DISPLAY,
+  data: displayFont,
+  weight: 500,
   style: "normal",
 } as const;
 
