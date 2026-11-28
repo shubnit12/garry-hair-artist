@@ -5,14 +5,15 @@ import type { HomePage } from "@/lib/content/types";
 import { BOOK_HREF } from "@/lib/site";
 
 /**
- * Average advance width of a UnifrakturMaguntia glyph in em ("Garry" measures
- * 2.42em). Slightly generous so any editor-supplied word fits its container.
+ * Average advance width of a Playfair Display (500) glyph in em ("Garry"
+ * measures 2.63em, "Glamour" 4.0em). Slightly generous so any editor-supplied
+ * word fits its container.
  */
-const SCRIPT_EM_PER_CHAR = 0.5;
+const SCRIPT_EM_PER_CHAR = 0.58;
 
 /**
  * Hero adapted from the reference: a narrow text column on the left with a
- * giant vertical blackletter word at its foot, and two tall portraits
+ * giant vertical display-type word at its foot, and two tall portraits
  * (narrow + wide) running to the right gutter. Below `lg` everything stacks
  * and the word becomes a horizontal line sized to the available width.
  */
@@ -45,7 +46,7 @@ export function HomeHero({ home }: { home: HomePage }) {
             className="relative mt-8 hidden min-h-32 flex-1 [container-type:size] lg:block"
           >
             <span
-              className="vertical-text absolute bottom-0 left-0 rotate-180 select-none whitespace-nowrap font-blackletter text-[clamp(6rem,11vw,12rem)] leading-none"
+              className="vertical-text absolute bottom-0 left-0 rotate-180 select-none whitespace-nowrap font-heading text-[clamp(6rem,11vw,12rem)] leading-none"
               style={{ fontSize: `min(calc(100cqh / ${scriptEm}), 95cqw, 18rem)` }}
             >
               {home.heroScript}
@@ -80,7 +81,7 @@ export function HomeHero({ home }: { home: HomePage }) {
           {/* Mobile / tablet: the same word as one horizontal line, never wider than the column. */}
           <div aria-hidden="true" className="mt-5 overflow-x-clip [container-type:inline-size] lg:hidden">
             <p
-              className="select-none whitespace-nowrap font-blackletter text-[clamp(4rem,22vw,10rem)] leading-[0.95]"
+              className="select-none whitespace-nowrap font-heading text-[clamp(4rem,22vw,10rem)] leading-[0.95]"
               style={{ fontSize: `min(calc(100cqw / ${scriptEm}), 11rem)` }}
             >
               {home.heroScript}
