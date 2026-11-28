@@ -1,6 +1,6 @@
 /**
- * Workspace icon in the Studio navbar: a monochrome blackletter "G" monogram
- * (the site's display face, loaded by the root layout) that follows the
+ * Workspace icon in the Studio navbar: a monochrome Playfair Display "G" monogram
+ * (the site's heading face, loaded by the root layout) that follows the
  * Studio's light/dark theme. Sanity sizes the SVG to its container.
  */
 export function StudioIcon() {
@@ -13,7 +13,7 @@ export function StudioIcon() {
         textAnchor="middle"
         style={{
           fill: "var(--card-bg-color, #fff)",
-          fontFamily: "var(--font-blackletter), 'Old English Text MT', Georgia, serif",
+          fontFamily: "var(--font-playfair), Georgia, serif",
           fontSize: 21,
         }}
       >
