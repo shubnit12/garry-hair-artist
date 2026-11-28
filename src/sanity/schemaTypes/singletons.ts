@@ -113,7 +113,7 @@ export const homePageType = defineType({
       ],
       validation: (r) => r.length(2).warning("The hero is designed for exactly two images"),
     }),
-    defineField({ name: "heroScript", title: "Vertical script word", description: "Large blackletter word down the side of the hero.", type: "string", group: "hero", validation: (r) => r.max(16) }),
+    defineField({ name: "heroScript", title: "Vertical script word", description: "Large decorative word down the side of the hero.", type: "string", group: "hero", validation: (r) => r.max(16) }),
     defineField({ name: "servicesHeading", title: "Services heading", description: "Heading of the featured services panel (pick featured services under Services).", type: "string", group: "sections" }),
     defineField({ name: "servicesIntro", title: "Services intro", type: "string", group: "sections" }),
     defineField({ name: "galleryHeading", title: "Portfolio heading", description: "Heading above your portfolio photos (managed under Portfolio).", type: "string", group: "sections" }),
