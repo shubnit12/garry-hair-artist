@@ -112,7 +112,7 @@ export function MobileMenu({ footerNote }: { footerNote: string }) {
               className="fixed inset-0 z-50 flex flex-col overflow-y-auto overscroll-contain bg-ink text-paper lg:hidden"
             >
               <div className="container-site flex h-[var(--header-height)] shrink-0 items-center justify-between border-b border-ink-line">
-                <span className="font-blackletter text-[2.5rem] leading-none" aria-hidden="true">GH</span>
+                <span className="font-heading text-[2.5rem] leading-none" aria-hidden="true">GH</span>
                 <button
                   type="button"
                   className="inline-flex size-11 items-center justify-center"
@@ -135,7 +135,7 @@ export function MobileMenu({ footerNote }: { footerNote: string }) {
                           href={link.href}
                           aria-current={active ? "page" : undefined}
                           onClick={() => setOpen(false)}
-                          className={`block font-blackletter text-[clamp(2.75rem,14vw,4.5rem)] leading-[1.1] ${active ? "" : "opacity-70 hover:opacity-100"}`}
+                          className={`block font-heading text-[clamp(2.75rem,14vw,4.5rem)] leading-[1.1] ${active ? "" : "opacity-70 hover:opacity-100"}`}
                         >
                           {link.label}
                         </Link>
