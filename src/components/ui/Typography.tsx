@@ -1,7 +1,7 @@
 import type { ElementType, ReactNode } from "react";
 
 /**
- * Blackletter display heading. Sizes are fluid (clamp) so headings scale from
+ * Display heading (Playfair Display). Sizes are fluid (clamp) so headings scale from
  * phones to large desktops without breakpoints.
  */
 const displaySizes = {
@@ -24,7 +24,7 @@ export function DisplayHeading({
   id?: string;
 }) {
   return (
-    <Tag id={id} className={`font-blackletter text-balance ${displaySizes[size]} ${className}`}>
+    <Tag id={id} className={`font-heading text-balance ${displaySizes[size]} ${className}`}>
       {children}
     </Tag>
   );
