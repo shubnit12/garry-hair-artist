@@ -4,7 +4,7 @@ import { getSiteSettings } from "@/lib/content/get";
 import {
   APPLE_ICON_PATH,
   APPLE_ICON_SIZE,
-  BRAND_INK,
+  BRAND_CANVAS,
   ICON_PATH,
   ICON_SIZE,
 } from "@/lib/seo/constants";
@@ -22,8 +22,8 @@ export default async function manifest(): Promise<MetadataRoute.Manifest> {
     start_url: "/",
     scope: "/",
     display: "standalone",
-    background_color: BRAND_INK,
-    theme_color: BRAND_INK,
+    background_color: BRAND_CANVAS,
+    theme_color: BRAND_CANVAS,
     lang: "en-CA",
     dir: "ltr",
     categories: ["beauty", "lifestyle"],
